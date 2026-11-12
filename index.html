@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="description" content="Catholic Companion for the Rosary, Divine Mercy, Angelus, Mass reading references, Scripture, saints, and prayer." />
 <title>Catholic Companion</title>
-<meta name="cpc-release" content="92">
+<meta name="cpc-release" content="93">
 <meta name="theme-color" content="#f4efe8" />
 <style id="cpc-consolidated-styles">
 /* ---- legacy-style-1 ---- */
@@ -5771,8 +5771,13 @@ body.cpc-prayer-screen-active #devotions.active{
  *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
 </style>
+
+<style id="cpc-v93-prayer-history-style">
+.cpc-prayer-history-note{margin-top:1.1rem;padding:.9rem 1rem;border:1px solid var(--line);border-radius:12px;background:var(--surface,#f7f2ea);font-size:.9em;line-height:1.6}
+.cpc-prayer-history-note p{margin:.45rem 0 0}
+</style>
 </head>
-<body data-cpc-version="92">
+<body data-cpc-version="93">
 <div class="app">
   <div class="topbar">
     <div class="brand"><span>Catholic Companion</span></div>
@@ -7335,7 +7340,8 @@ function showLibrary(type,{fromHistory=false}={}){stopSpeech();const libraryPane
     {key:'morning-night',label:'Morning & Night',icon:'☀️',items:[
       ['🌅','Morning Prayer',`Come, Holy Spirit, help me to say my prayers well. O Blessed Trinity, I believe in You, I hope in You, I love You, I adore You.<br><br>O My God, I offer You through the Immaculate Heart of Mary, all my thoughts, words, actions and sufferings of this day, to please You, to honor You and to make up for my sins.<br><br>Sweet Mother Mary, keep me in your care. O Virgin Mother Mary, help me to heaven above. Mother of Jesus, keep me always as your loving child.`],
       ['💼','Prayer For Good Work Week',`Heavenly Father, as I begin this workweek, I ask for Your guidance and peace.<br><br>Bless my efforts, my conversations, and my decisions.<br>Help me to work with integrity, patience, and joy, remembering that all I do is for You.<br>Grant me strength for challenges, wisdom for choices, and kindness in every interaction.<br><br>Amen.`],
-      ['🌙','Night Prayer',`My God and Father, I thank You for all the blessings You have given me today. I am sorry for all my sins because they have hurt You, my dearest Father. Forgive me O God, and help me never to offend you again.<br><br>Have mercy on poor sinners and all who need Your help. Bless my father and mother, my brothers, sisters and friends. In Your name, O God, I go to sleep this night. My dear Mother Mary, help me to love God more and keep me from every sin. My Guardian Angel, help me. Jesus, Mary, Joseph!`]
+      ['🌙','Night Prayer',`My God and Father, I thank You for all the blessings You have given me today. I am sorry for all my sins because they have hurt You, my dearest Father. Forgive me O God, and help me never to offend you again.<br><br>Have mercy on poor sinners and all who need Your help. Bless my father and mother, my brothers, sisters and friends. In Your name, O God, I go to sleep this night. My dear Mother Mary, help me to love God more and keep me from every sin. My Guardian Angel, help me. Jesus, Mary, Joseph!`],
+      ['🕯️','Prayer for Daily Neglects',`Eternal Father, I offer You the Sacred Heart of Jesus, with all its love, all its sufferings, and all its merits.<br><br><strong>First:</strong> To expiate all the sins I have committed this day and during all my life. Glory be to the Father, etc.<br><br><strong>Second:</strong> To purify the good I have done poorly this day and during all my life. Glory be to the Father, etc.<br><br><strong>Third:</strong> To supply for the good I ought to have done, and that I have neglected this day and all my life. Glory be to the Father, etc.<div class="cpc-prayer-history-note" role="note"><strong>History (traditional account)</strong><p>Soon after the death of a certain Poor Clare nun, she appeared to her abbess, who was praying for her, and said: &quot;I went straight to Heaven because I paid all my debts by virtue of this prayer&quot;</p></div>`]
     ]},
     {key:'jesus-family',label:'Jesus & the Holy Family',icon:'✝️',items:[
       ['👶','Prayer to Infant Jesus',`Dear little Infant Jesus, I thank You for leaving heaven to become a Child like me. I want to be like You, kind and pure and good. Always be my Friend and keep my soul from sin. Bless my mother and father, my brothers and sisters too. Bless all who are good to me, and all who are in need. Jesus, Infant Savior, give peace to the world!`],
