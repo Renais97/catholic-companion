@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="description" content="Catholic Companion for the Rosary, Divine Mercy, Angelus, Mass reading references, Scripture, saints, and prayer." />
 <title>Catholic Companion</title>
-<meta name="cpc-release" content="93">
+<meta name="cpc-release" content="94">
 <meta name="theme-color" content="#f4efe8" />
 <style id="cpc-consolidated-styles">
 /* ---- legacy-style-1 ---- */
@@ -5772,12 +5772,30 @@ body.cpc-prayer-screen-active #devotions.active{
 }
 </style>
 
-<style id="cpc-v93-prayer-history-style">
-.cpc-prayer-history-note{margin-top:1.1rem;padding:.9rem 1rem;border:1px solid var(--line);border-radius:12px;background:var(--surface,#f7f2ea);font-size:.9em;line-height:1.6}
-.cpc-prayer-history-note p{margin:.45rem 0 0}
+<style id="cpc-v94-prayer-history-style">
+/* Keep the historical context readable in both themes; never use a light fallback in dark mode. */
+.cpc-prayer-history-note{
+  margin-top:1.1rem;
+  padding:.9rem 1rem;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--panel);
+  color:var(--ink);
+  font-size:.9em;
+  line-height:1.6;
+}
+.cpc-prayer-history-note strong{color:var(--accent)}
+.cpc-prayer-history-note p{margin:.45rem 0 0;color:inherit}
+[data-theme="dark"] .cpc-prayer-history-note{
+  background:#392f2a;
+  border-color:#6a584d;
+  color:#f4eee7;
+}
+[data-theme="dark"] .cpc-prayer-history-note strong{color:#efd29b}
+[data-theme="dark"] .cpc-prayer-history-note p{color:#f4eee7}
 </style>
 </head>
-<body data-cpc-version="93">
+<body data-cpc-version="94">
 <div class="app">
   <div class="topbar">
     <div class="brand"><span>Catholic Companion</span></div>
